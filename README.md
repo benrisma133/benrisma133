@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ismail%20Benrahhal&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20.NET%20Developer&descSize=18&descAlignY=58&descColor=7ecfff" width="100%"/>
+
+</div>
+
+<br/>
+
 <p align="center">
   <a href="https://github.com/benrisma133"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=7ECFFF&center=true&vCenter=true&multiline=false&width=500&lines=Building+clean%2C+scalable+business+software;C%23+%7C+.NET+Core+%7C+ASP.NET+%7C+WPF;Freelance+Developer+%E2%80%94+Kenitra%2C+Morocco+%F0%9F%87%B2%F0%9F%87%A6" alt="Typing SVG"/></a>
 </p>
@@ -79,3 +87,5 @@ I'm a **Full-Stack .NET Developer** focused on building reliable, well-structure
 </p>
 
 <p align="center"><em>Open to freelance work and exciting collaborations.</em></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
